@@ -33,6 +33,13 @@ npm run component:new -- code-indexer
 npm run check
 ```
 
+## Work graph — moved
+
+`packages/work-graph/` and `prototype/` were extracted to
+`agentsam-sdk/packages/work-graph/` on 2026-09-18 and registered in
+`protocol/capabilities/manifest.json` (`workgraph.*`). The copies here are
+stale — use the canonical package for anything new.
+
 ## Mobile client lab (`app/mobile`)
 
 Rapid-fire mobile dashboards and Agent Sam tab UX — relocated from `inneranimalmedia/mobile/`. See [`docs/app-mobile-lab.md`](docs/app-mobile-lab.md).
